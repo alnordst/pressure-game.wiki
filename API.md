@@ -181,7 +181,7 @@ files | number | number of files (columns) in this game's map
 Field | Data Type | Description
 ----- | --------- | -----------
 id | number | internal database key
-name | string | unique map name
+map_name | string | unique map name
 ranks | number | number of ranks (rows) in map
 files | number | number of files (columns) in map
 terrain | [Terrain String](#terrain-string) | terrain tile layout
