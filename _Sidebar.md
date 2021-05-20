@@ -1,0 +1,5 @@
+[API](/alnordst/pressure-game/wiki/api)
+- [Endpoints](/alnordst/pressure-game/wiki/api#endpoints)
+  - [GETs](/alnordst/pressure-game/wiki/api#gets)
+  - [POSTs](/alnordst/pressure-game/wiki/api#posts)
+- [Datatypes](/alnordst/pressure-game/wiki/api#datatypes)
