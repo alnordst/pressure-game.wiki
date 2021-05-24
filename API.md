@@ -143,7 +143,7 @@ Code | Payload | Expectation
 200 | | Settings updated successfully.
 400 | | Failed to update settings, probably a malformed settings object.
 
-## Data Types
+# Data Types
 
 ### Player Object
 A player's profile and user settings.
@@ -200,7 +200,8 @@ unit | object | [see below](#unit)
 heading | [heading](#heading) | heading for this square
 threat | object | [see below](#threat)
 defense | number | cumulative defense modifier for a unit on this square
-available moves | array of [headings](#heading) | headings of squares that this unit can legally move to
+availableMoves | array of [headings](#heading) | headings of squares that this unit can legally move to
+threatenedBy | object | [see below](#threatenedBy)
 
 ##### Terrain
 Field | Data Type | Description
@@ -215,12 +216,19 @@ Field | Data Type | Description
 ----- | --------- | -----------
 type | string | unit type
 team | string | indicates which team the unit belongs to: 'red' or 'blue'
+threatens | array | array of headings of squares that this unit threatens
 
 ##### Threat
 Field | Data Type | Description
 ----- | --------- | -----------
 red | number | amount of threat imposed by red units on this square
 blue | number | amount of threat imposed by blue units on this square
+
+##### ThreatenedBy
+Field | Data Type | Description
+----- | --------- | -----------
+red | array | array of headings of red units that threaten this square
+blue | array | array of headings of blue units that threaten this square
 
 ### Unit String
 A string with each character representing a square of the board. Squares are covered left to right, top to bottom:
